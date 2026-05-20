@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petro Energy S.A. | Angular Corporate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="header-overlay">
+      <h1>PETRO ENERGY</h1>
+      <p>Inovação, Desenvolvimento e Segurança Energética</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <ul>
+      <li><button onclick="navegar('home')" id="btn-home" class="active">Home</button></li>
+      <li><button onclick="navegar('institucional')" id="btn-institucional">Institucional</button></li>
+      <li><button onclick="navegar('projetos')" id="btn-projetos">Projetos Sociais</button></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    
+    <section id="page-home" class="page active">
+      <h2>Últimas Novidades da Empresa</h2>
+      <p class="intro">Confira nossos principais projetos de exploração de combustíveis fósseis e o impacto econômico positivo gerado.</p>
+      <div class="feed-grid" id="feed-conteudo"></div>
+    </section>
+
+    <section id="page-institucional" class="page">
+      <h2>Quem Somos</h2>
+      <p class="intro">A Petro Energy é uma das maiores companhias petrolíferas do país listada em bolsa, focada no desenvolvimento socioeconômico.</p>
+      
+      <div class="image-banner-container">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80" alt="Plataforma Petro Energy" class="inst-img">
+      </div>
+
+      <div class="inst-grid">
+        <div class="card bg-blue">
+          <h3>Nossa História</h3>
+          <p>Fundada com o objetivo de impulsionar a matriz industrial nacional, a Petro Energy consolidou-se como referência na exploração segura de recursos em águas profundas.</p>
+        </div>
+        <div class="card">
+          <h3>Missão</h3>
+          <p>Abastecer o mercado de forma contínua e segura, gerando riqueza e energia fóssil de alta performance com responsabilidade corporativa.</p>
+        </div>
+        <div class="card">
+          <h3>Visão</h3>
+          <p>Ser reconhecida globalmente como a companhia de óleo e gás mais eficiente na transição operacional, unindo alta rentabilidade à preservação ambiental.</p>
+        </div>
+        <div class="card bg-blue">
+          <h3>Valores Corporativos</h3>
+          <p>Segurança Operacional, Transparência com o Mercado, Inovação Tecnológica e Compromisso Ambiental.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-projetos" class="page">
+      <h2>Projetos Sociais Mantidos pela Petro Energy</h2>
+      <p class="intro">Acreditamos que a exploração energética deve caminhar lado a lado com o desenvolvimento humano.</p>
+      <div class="social-list" id="projetos-conteudo"></div>
+    </section>
+
+  </main>
+
+  <div class="modal" id="modal-post">
+    <div class="modal-content">
+      <span class="close" onclick="fecharModal()">&times;</span>
+      <h2 id="modal-titulo"></h2>
+      <div id="modal-image-container"></div>
+      <p id="modal-texto"></p>
+      <p class="environmental-note">🌱 <em>A Petro Energy investe em tecnologias de segurança para alinhar a produção energética com o futuro do meio ambiente.</em></p>
+    </div>
+  </div>
+
+  <footer class="main-footer">
+    <p>&copy; 2026 Petro Energy S.A. Todos os direitos reservados. Trabalho Acadêmico UNG - Ciência da Computação.</p>
+  </footer>
+
+  <script src="services/project.service.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

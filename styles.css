@@ -1,0 +1,81 @@
+:root {
+  --primary-color: #0b3c5d;
+  --secondary-color: #328cc1;
+  --light-color: #f9f9f9;
+  --dark-color: #1d2731;
+  --gold-accent: #d9b310;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--light-color);
+  color: var(--dark-color);
+  line-height: 1.6;
+}
+
+/* Header */
+.main-header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 4px solid var(--gold-accent);
+}
+
+/* Nav (Menu) */
+.main-nav { background-color: var(--dark-color); }
+.main-nav ul { list-style: none; display: flex; justify-content: center; }
+.main-nav button {
+  background: none; border: none; color: white; padding: 15px 25px;
+  font-weight: bold; cursor: pointer; font-size: 1rem; transition: 0.3s;
+}
+.main-nav button:hover, .main-nav button.active { background-color: var(--secondary-color); }
+
+@media (max-width: 600px) {
+  .main-nav ul { flex-direction: column; text-align: center; }
+}
+
+/* Container principal */
+.container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 30px 0; min-height: 65vh; }
+.page { display: none; }
+.page.active { display: block; }
+
+/* Grid do Feed e Cards */
+.intro { margin-bottom: 25px; color: #555; }
+.feed-grid, .inst-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;
+}
+.card {
+  background: white; padding: 20px; border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-top: 4px solid var(--secondary-color);
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.bg-blue { background-color: #eef5f9; border-left: 5px solid var(--primary-color); border-top: none; }
+.card h3 { color: var(--primary-color); margin-bottom: 10px; }
+.card button {
+  background-color: var(--primary-color); color: white; border: none;
+  padding: 10px; cursor: pointer; font-weight: bold; border-radius: 4px; margin-top: 15px;
+}
+.card button:hover { background-color: var(--secondary-color); }
+
+/* Lista de Projetos Sociais */
+.social-list { display: flex; flex-direction: column; gap: 15px; }
+.social-item { background: white; padding: 20px; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); position: relative; }
+.social-item h3 { color: var(--secondary-color); margin-bottom: 5px; }
+.badge { position: absolute; top: 15px; right: 20px; background: var(--gold-accent); color: var(--dark-color); font-weight: bold; font-size: 0.8rem; padding: 3px 10px; border-radius: 20px; }
+
+/* Modal */
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center; }
+.modal-content { background: white; padding: 30px; width: 90%; max-width: 600px; border-radius: 8px; position: relative; }
+.close { position: absolute; top: 10px; right: 20px; font-size: 2rem; cursor: pointer; }
+.environmental-note { margin-top: 20px; background: #eef7ed; padding: 10px; border-left: 4px solid #4caf50; }
+
+/* Footer */
+.main-footer { background-color: var(--dark-color); color: #999; text-align: center; padding: 15px 0; font-size: 0.9rem; margin-top: 40px; }
+}
