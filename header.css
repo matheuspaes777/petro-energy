@@ -1,0 +1,21 @@
+.main-header {
+    background: linear-gradient(rgba(11, 60, 93, 0.85), rgba(29, 39, 49, 0.9)),
+                url('https://images.unsplash.com/photo-1542060748-10c28b629f6f?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    color: #ffffff;
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 4px solid #d9a74a;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+}
+
+.main-header p {
+    font-size: 1.2rem;
+    margin: 0;
+    opacity: 0.9;
+}
